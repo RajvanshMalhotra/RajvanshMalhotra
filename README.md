@@ -1,64 +1,81 @@
 <p align="center">
-  <img src="https://github.com/RajvanshMalhotra/RajvanshMalhotra/blob/main/assets_/tom.png" alt="Tom loves Transformer Architecture" width="450"/>
+  <img src="assets_/tom.png" alt="Tom loves Transformer Architecture" width="420"/>
 </p>
 
-#  💪 About Me
-<br><br>I'm Rajvansh Malhotra, a Computer Engineering student at NIT Kurukshetra, am into ml,dl,gen ai. I guess the picture above speaks for itself 😎.<br><br>
+<h1 align="center">Hi, I'm Rajvansh 👋</h1>
 
-My work spans from machine learning to deep learning and transormers, with hands-on experience in projects involving nerual nets,sequence to sequence models,Vision Transformers,fine-tuning llms and  Agentic ai.
-I'm always up to date with the latest tools and methods, and I enjoy combining technical depth with practical execution. Whether it's optimizing performance, scaling systems, or simplifying complex tasks, I focus on delivering clean, effective solutions.<br><br>
+<p align="center">
+  <b>ML engineer · LLM agents · GPU performance</b><br>
+  Computer Engineering, NIT Kurukshetra<br>
+  <i>I train models, build agents, and make GPUs stop slacking off.</i>
+</p>
 
-What I bring: Strong technical skills, fast learning, and execution and deep research mindset.
-
-I build agents and llm pipelines and train neural nets.
-
-I’m always open to opportunities that involve building and  learning.
-
-## 🎯 **Current Focus:**
-Building next-gen AI systems that don't just work, they dominate benchmarks and solve real problems, also digging the path towards agi also rizzin side by side.
-
-## 🏆 **About me :**
-- **AMAZON ML CHALLENGE 2025:** AIR 2313 
-- **Deepfake Detection:** Engineered a tailored approach to tackle deepfakes, using golden rations and eye spacing ratios, paper in review !
-- **LinkedIn ai Agent:** Scales to 100s of jobs with multithreaded efficiency and custom caching basically redis on steroids
-- **LIA2.0:** this is a newer verison of the linkdin ai agent it integrates redis, and queuing of tasks, needless to say true autonomy/AGI is far but with better open source reasoning models it can be achieved.RUBRICS act as a good heuristic and reduces hallucination of responses to a great extent. KEY thing to learn: prompt injection. 
-- **Optimum_React :** custom ReAct agent implemented from scratch, gives more control than simple abstracting and using other frameworks, easy to understand, no unnecessary hassle.
-played around with memory,orchestration, hierachial thoughts,byte size node linkage, but will get there soon! (for more go on repo!)
-P.S : made with caffine,like optimus prime :)
-- **Fine-tuning:** QLoRA implementation with 4-bit quantization, for the novel purpose of 'rizzing'.
-- **IEEE Confrence:** Battery health optimization paper using residual physics has been accepted in ieee confrence.
-- **Watch nerd** From the dial color to the movement, basically sheldon but to watches and ml.
-
-## 🚀 **What I'm Working On:**
-I Build ML on 3AM thoughts.Apart from that professionally I work on neural nets any deep learning model I get my hands on and use them to solve problems.
-
-## **Philosophy I admire:**
-*"किसी चीज़ को शिद्दत से चाहो तो पूरी कायनात तुम्हें उससे मिलाने में लग जाती है"*
-
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) 
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white)
-![DagsHub](https://img.shields.io/badge/DagsHub-000000?style=for-the-badge&logo=dagsHub&logoColor=white)
-
-
-
-# 📊 GitHub Stats:
-
-![](https://nirzak-streak-stats.vercel.app/?user=rajvanshmalhotra&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rajvanshmalhotra&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-### 👀 Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=RajvanshMalhotra&style=for-the-badge)
-
-
-
-
-## **contact me:**
-- 📧 **Email:** 2004rajvnsh@gmail.com  
-- 💼 **LinkedIn:** [linkedin.com/in/rajvanshm1](https://linkedin.com/in/rajvanshm1)  
+<p align="center">
+  <a href="https://linkedin.com/in/rajvanshm1"><img src="https://img.shields.io/badge/LinkedIn-rajvanshm1-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:2004rajvansh@gmail.com"><img src="https://img.shields.io/badge/Email-2004rajvansh%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
+  <img src="https://komarev.com/ghpvc/?username=RajvanshMalhotra&style=flat&label=profile%20views">
+</p>
 
 ---
 
-*Scroll down to see what happens when engineering meets obsession* 🚀⚡
+## 🔦 Featured: [SCOOBY](https://github.com/RajvanshMalhotra/SCOOBY)
+
+**Scheduling and Code Optimization for Optimal Batch Yield.** Two AI agents that keep GPU training jobs fast. My final-year project, built end to end.
+
+- ⚡ **Kernel agent.** A 1.7B model I trained (GRPO + LoRA) writes Triton GPU kernels, checks they are genuine, and hot-swaps them into a running training job.
+  - **49%** of KernelBench Level 1 correct, up from 38%.
+  - **9%** of problems faster than `torch.compile`, up from 3%.
+- 🧠 **Taught it to think like a compiler.** Telling the model the strategy failed: it ignored the rule 70 of 75 times. Showing it 117 verified examples took fused problems from **1 → 16 of 25**.
+- 🧭 **Cluster agent.** An RL policy that decides, in 0.17 ms, whether to wait out a slow GPU or act on it. It gains **+12.2** goodput points over the best hand-written rule under heavy faults.
+- 🛡️ **Anti-cheat verifier.** LLM-written kernels can't fool it: it caught **9 of 9** planted cheat types.
+
+All benchmark numbers come from the official KernelBench harness on an H100.
+
+---
+
+## 🏆 Highlights
+
+| | |
+|---|---|
+| 📄 **IEEE conference paper (accepted)** | Battery health optimization with residual physics |
+| 📄 **Deepfake detection paper (in review)** | Detection from facial geometry: golden ratios and eye-spacing ratios |
+| 🥇 **Amazon ML Challenge 2025** | All-India Rank 2313 |
+| ⚡ **SCOOBY** | Self-trained 1.7B kernel-writing model; KernelBench L1 49%, L2 1 → 16/25 |
+
+## 🛠️ Things I've built
+
+- **[SCOOBY](https://github.com/RajvanshMalhotra/SCOOBY):** GPU cluster and kernel optimisation agents (above).
+- **[optimum_ReAct](https://github.com/RajvanshMalhotra/optimum_ReAct):** a ReAct agent written from scratch, with no framework hiding the interesting parts. It experiments with memory, orchestration and hierarchical thoughts.
+- **LinkedIn AI agent → LIA 2.0:**
+  - A job-application agent that scales to hundreds of jobs with multithreading and custom caching.
+  - v2 adds Redis and task queues.
+  - Rubric-based checks cut hallucinated answers sharply.
+  - Lesson learned the fun way: prompt injection is real.
+- **QLoRA fine-tuning:** 4-bit quantized LLM fine-tuning. The use case was creative; the engineering was serious.
+
+## 🔭 Currently
+
+Making small models punch above their weight: RL for code generation, verifiable rewards, self-improving agents, and getting more FLOPs out of every GPU.
+
+## 💻 Toolbox
+
+**ML / LLMs:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Triton](https://img.shields.io/badge/Triton-GPU%20kernels-76B900?style=flat) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat&logo=dvc&logoColor=white)
+
+**Backend / infra:** ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0072C6?style=flat&logo=microsoftazure&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat&logo=githubactions&logoColor=white)
+
+**Languages:** ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+
+## 📊 Stats
+
+<p>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=rajvanshmalhotra&theme=github_dark&hide_border=true" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajvanshmalhotra&theme=github_dark&hide_border=true&layout=compact" height="165">
+</p>
+
+## ⌚ Off the clock
+
+A watch nerd, from the dial colour to the movement. Basically Sheldon, but for watches and ML. Most of my best ideas show up around 3 AM, powered by caffeine.
+
+---
+
+<p align="center"><i>"किसी चीज़ को शिद्दत से चाहो तो पूरी कायनात तुम्हें उससे मिलाने में लग जाती है"</i></p>

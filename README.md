@@ -35,7 +35,7 @@ All benchmark numbers come from the official KernelBench harness on an H100.
 
 ## 🏆 Highlights
 
-| | |
+| Achievement | Details |
 |---|---|
 | 📄 **IEEE conference paper (accepted)** | Battery health optimization with residual physics |
 | 📄 **Deepfake detection paper (in review)** | Detection from facial geometry: golden ratios and eye-spacing ratios |

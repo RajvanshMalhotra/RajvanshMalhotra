@@ -57,7 +57,7 @@ It taught me a lesson I keep coming back to: small models learn far more from go
 
 - **IEEE conference paper (accepted).** Battery health optimization using residual physics: combining physical models with machine learning for more accurate battery health estimates.
 - **Deepfake detection paper (under review).** A detection approach based on facial geometry, using proportions such as golden ratios and eye-spacing ratios.
-- **Amazon ML Challenge 2025.** All-India Rank 2313.
+- **Amazon ML Challenge 2026.** All-India Rank **313**.
 - **SCOOBY.** A 1.7B kernel-writing model trained end to end, evaluated on the official KernelBench harness on NVIDIA H100 GPUs.
 
 ---

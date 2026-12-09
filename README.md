@@ -6,7 +6,7 @@
 
 <p align="center">
   Machine Learning Engineer &nbsp;·&nbsp; LLM Agents &nbsp;·&nbsp; GPU Performance<br>
-  B.Tech Computer Engineering, NIT Kurukshetra
+  B.Tech Computer Engineering, NIT Kurukshetra (2023 – 2027)
 </p>
 
 <p align="center">
@@ -18,82 +18,98 @@
 
 ## About me
 
-I'm a computer engineering student who loves the point where machine learning meets real systems. I enjoy training models, but I enjoy it even more when I understand why they behave the way they do, and when that understanding turns into something faster, more reliable or more useful.
+I'm a computer engineering student who loves the point where machine learning meets real systems. I enjoy training models, and I enjoy it even more when I understand why they behave the way they do, and when that understanding turns into something faster, more reliable or more useful to real people.
 
-Most of my work sits in three areas:
-- **Language-model agents** that plan, use tools and check their own work.
-- **Training methods** such as reinforcement learning, LoRA and fine-tuning that help small models do more than their size suggests.
-- **GPU performance:** the kernels, memory traffic and scheduling that decide how fast all of it runs.
+My work spans:
+- **LLM agents and retrieval systems:** ReAct agents, RAG pipelines, LLM evaluation.
+- **Model training:** reinforcement learning, LoRA fine-tuning, physics-informed networks.
+- **Performance:** GPU kernels, scheduling, and shaving seconds off production pipelines.
 
-I like reading papers and then building the idea myself, from scratch where I can. Building it is how I really learn it.
-
-I care about honest engineering. I measure before I claim, I report what didn't work alongside what did, and I keep projects simple enough for someone else to pick up and extend. I'm always happy to learn from people who know more than I do, and to share what I've learned along the way.
+I like reading a paper and then building the idea myself, from scratch where I can. I care about honest engineering: I measure before I claim, I report what didn't work alongside what did, and I build things other people can pick up and extend.
 
 ---
 
 ## Featured project: SCOOBY
 
-**[SCOOBY: Scheduling and Code Optimization for Optimal Batch Yield](https://github.com/RajvanshMalhotra/SCOOBY)**
+**[SCOOBY: Scheduling and Code Optimization for Optimal Batch Yield](https://github.com/RajvanshMalhotra/SCOOBY)**. A self-healing, self-improving system for training large models. My B.Tech final-year project (2026).
 
-My final-year project, and the most ambitious thing I have built so far. Training large models on GPUs wastes much of the hardware's potential: one slow GPU holds back the whole cluster, and much of the code makes far more trips to memory than it needs to. SCOOBY tackles both problems with two cooperating AI agents.
+Training on GPUs wastes much of the hardware's potential: one slow or failing GPU holds back the whole cluster, and much of the code moves far more data through memory than it needs to. SCOOBY tackles both problems with two cooperating AI agents.
 
-**The kernel agent** is a 1.7-billion-parameter model that I trained with reinforcement learning (GRPO) and LoRA. It writes custom Triton GPU kernels, proves they are genuinely correct, and swaps the fastest one into a running training job.
-- On the official KernelBench benchmark it solves **49%** of Level 1 problems, up from 38% for the model I started with.
-- It beats PyTorch's own compiler on **9%** of problems, up from 3%.
+**Cluster agent.** A PPO reinforcement-learning agent that judges every GPU against its own normal speed. It decides in **0.17 ms** whether to wait, rebalance work, remove a machine, or bring it back.
+- In a live distributed-training test under GPU overload, it kept **78%** of training speed, compared with 54% with no agent.
+- In simulation under heavy faults it beats the best hand-written rule by up to **12.2 points** of goodput.
 
-**Teaching it to think like a compiler.** The harder Level 2 problems chain several operations together. I studied how `torch.compile` handles them and tried to teach the model the same strategy.
-- Explaining the strategy in the prompt did not work: the model ignored it in 70 of 75 attempts.
-- Training it on 117 verified examples did: it went from **1 to 16 of 25** problems solved.
+**Kernel agent.** A 1.7B-parameter model I trained with reinforcement learning (GRPO) and LoRA. It writes Triton GPU kernels and hot-swaps the fastest verified one into a running training job.
+- On the official KernelBench benchmark it solves **49%** of Level 1 problems, up from 38%.
+- It beats `torch.compile` on **9%** of problems, up from 3%.
+- **It learned a compiler's strategy from examples.** Explaining the strategy in the prompt failed: the model ignored it in 70 of 75 attempts. Training it on 117 verified examples took the harder fused problems from **1 to 16 of 25**.
 
-It taught me a lesson I keep coming back to: small models learn far more from good examples than from instructions.
+**Strict kernel checker.** It tests every kernel on hidden inputs, unseen shapes, and both training and evaluation modes. Across 5,857 kernels it caught **2.7%** that standard checks wrongly passed.
 
-**The cluster agent** is a reinforcement-learning policy that watches each GPU against its own normal behaviour. Every 0.17 milliseconds it decides whether to wait out a slowdown or act on it. Under heavy faults it keeps **12.2 percentage points** more useful training throughput than the best hand-written rule.
+**Recursive self-improvement.** A pipeline in which the model retrains on its own checker-verified kernels, behind a statistical gate. It is evaluated through pre-registered experiments with significance tests.
 
-**A verifier that keeps everything honest.** Every generated kernel is tested in isolation, on hidden inputs, for signs of shortcuts. It caught all **9 of 9** types of cheating we planted.
+---
+
+## Projects
+
+### [Gotham Orbital](https://github.com/RajvanshMalhotra/optimum_ReAct): agentic satellite intelligence platform
+- **Agents and memory.** A multi-agent platform I designed and built from scratch on my own ReAct framework. It runs **3 concurrent LLM agents** over a hybrid memory layer that combines BM25 search, embeddings and a knowledge graph.
+- **Production backend.** Deployed on **AWS EC2** with Docker and GitHub Actions CI/CD, with concurrency limits and automatic retries for resilience. The frontend is in [Gotham-frontend](https://github.com/RajvanshMalhotra/Gotham-frontend).
+
+### [BLR Parking Intelligence](https://github.com/RajvanshMalhotra/rag-it-all-/tree/main/blr-parking-rag): Flipkart Gridlock Hackathon
+- **Hotspots and patrols.** An AI system over **298,443** GPS parking-violation records in Bengaluru. It ranks hotspots by urgency, predicts how congestion spreads, and plans a 5-stop patrol route.
+- **Grounded answers.** A RAG pipeline on Qwen3-8B answers questions. Every answer is fact-checked asynchronously by three judge models, with no added wait for the user, and rejected answers feed a loop that improves future prompts.
+- **Unbiased ranking.** The LightGBM LambdaRank model is trained on hotspot growth rate, grounded in traffic-flow theory, instead of heuristic scores.
+
+### [Yojana AI](https://github.com/RajvanshMalhotra/yojana_ai): bilingual government-scheme discovery
+- **A Hindi/English voice assistant** that helps citizens find government schemes they qualify for.
+- **Faster responses.** Profiling the three slowest steps and moving lightweight tasks to a faster model (Groq Llama 3.1 8B) cut response time from **33 s to under 5 s**.
+- **Faster speech.** Streaming the spoken reply sentence by sentence, while the answer is still being generated, cut the perceived audio delay from **20 s to about 2 s**.
+
+### [Battery Health Optimization](https://github.com/RajvanshMalhotra/battery-management-): published in IEEE Xplore
+- **The model.** A physics-informed neural network (PyTorch) that estimates battery charge and health in real time, with the battery's physics equations built into the training loss. It reaches **R² = 0.997**.
+- **On-device deployment.** It runs on a low-cost **ESP32** as a C++ TinyML engine, so no cloud connection is needed.
+
+### [Amazon ML Challenge 2026](https://github.com/RajvanshMalhotra/winning_ml_challenge_sol): business entity resolution, All-India Rank 313
+- **The task.** Matching noisy business records across three independent sources that share no common IDs.
+- **The result.** A final leaderboard score of **0.987** macro F0.5.
+
+---
+
+## Experience
+
+**AI/ML Intern, Samvedya AI**, in collaboration with AIIMS Delhi (Mar – May 2025)
+- **Visual-abstract tool.** Shipped, in 3 weeks, an MVP that converts PNG designs into SVG using vision-model analysis and chained LLM calls. It speeds up visual-abstract creation for clinical research.
+- **Clinical Q&A.** Built a RAG pipeline for grounded question answering over clinical visual abstracts. It reached **80% answer accuracy** in deployment at AIIMS Delhi.
+
+**Machine Learning Research Intern, NIT Kurukshetra** (Jun – Dec 2024)
+- **Deepfake detection.** Raised accuracy from **60% to 82%** by extracting VGG19 features, selecting the top 1,000 with a Random Forest, and moving to a Vision Transformer.
+- **Facial geometry.** Added facial-geometry features with OpenCV and trained a custom neural network on them, reaching state-of-the-art accuracy on the dataset. The paper is under review.
 
 ---
 
 ## Achievements
 
-- **IEEE conference paper (accepted).** Battery health optimization using residual physics: combining physical models with machine learning for more accurate battery health estimates.
-- **Deepfake detection paper (under review).** A detection approach based on facial geometry, using proportions such as golden ratios and eye-spacing ratios.
-- **Amazon ML Challenge 2026.** All-India Rank **313**.
-- **SCOOBY.** A 1.7B kernel-writing model trained end to end, evaluated on the official KernelBench harness on NVIDIA H100 GPUs.
-
----
-
-## Other things I have built
-
-**[optimum_ReAct](https://github.com/RajvanshMalhotra/optimum_ReAct).** A ReAct-style agent written from scratch, without relying on an agent framework. Building it myself gave me full control over how the agent reasons and acts, and a much deeper understanding of memory, orchestration and hierarchical planning in agents.
-
-**LinkedIn AI agent and LIA 2.0.** An autonomous job-application agent that scales to hundreds of applications through multithreading and a custom caching layer. The second version adds Redis and task queues for reliability. It uses rubric-based checks to keep the model's answers grounded, which reduced hallucinated responses substantially. It also gave me a hands-on understanding of prompt injection and how to defend against it.
-
-**LLM fine-tuning with QLoRA.** 4-bit quantized fine-tuning of large language models, which makes it possible to adapt capable models on modest hardware.
-
----
-
-## What I'm exploring now
-
-I'm most excited about making small models genuinely capable:
-- reinforcement learning with verifiable rewards;
-- agents that improve themselves safely, without fooling themselves;
-- getting the most out of every GPU through better kernels and smarter scheduling.
-
-I'm always glad to talk about any of these, and open to research collaborations and roles where I can build and keep learning.
+- **Amazon ML Challenge 2026:** All-India Rank **313**, up from Rank 2313 in 2025.
+- **Top 50** in the Rumik Hackathon.
+- **IEEE Xplore publication** on physics-informed battery health estimation.
+- **300+** problems solved on LeetCode and other platforms.
+- **Taekwondo:** 3 gold medals and 1 silver.
 
 ---
 
 ## Tools I work with
 
-**Machine learning:** PyTorch, Triton, CUDA, TensorFlow, Keras, scikit-learn, Hugging Face, MLflow, DVC<br>
-**Systems and backend:** Python, FastAPI, Docker, Redis, MongoDB, MySQL, Supabase, AWS, Azure, GitHub Actions, Grafana<br>
-**Languages:** Python, C++, C, Java, JavaScript, LaTeX
+**Languages:** Python, C/C++, SQL<br>
+**LLMs:** fine-tuning (LoRA, QLoRA), RAG and retrieval, ReAct agents, LLM evaluation (LLM-as-a-judge), prompt engineering<br>
+**Machine learning:** PyTorch, Triton, TensorFlow, scikit-learn, LightGBM, OpenCV, Pandas, Matplotlib<br>
+**Systems:** FastAPI, Docker, AWS EC2, GitHub Actions, MLflow, Git
 
 ---
 
 ## Beyond code
 
-Outside engineering I'm a dedicated watch enthusiast. I find the same joy in a well-made mechanical movement that I find in a well-designed system: many small parts, each doing its job precisely, adding up to something that just works.
+Outside engineering I'm a dedicated watch enthusiast and a martial artist. I find the same joy in a well-made mechanical movement that I find in a well-designed system: many small parts, each doing its job precisely, adding up to something that just works.
 
 <p align="center"><i>"किसी चीज़ को शिद्दत से चाहो तो पूरी कायनात तुम्हें उससे मिलाने में लग जाती है"</i><br>
 <sub>When you truly want something, the whole universe conspires to help you achieve it.</sub></p>

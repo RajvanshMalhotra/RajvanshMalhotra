@@ -52,6 +52,19 @@ Training on GPUs wastes much of the hardware's potential: one slow or failing GP
 
 ## Projects
 
+### [Sam](https://github.com/RajvanshMalhotra/sam): Hinglish voice co-driver, winner of the Gnani.ai hackathon
+- **A voice-first co-passenger for Indian roads.** Say "Hey Sam" and it navigates, finds dhabas along the route ahead, plays music, orders groceries on the way home, and calls for help if you crash. All of it in Hindi, English or anything in between.
+- **The voice pipeline.** Gnani Vachana speech-to-text, tuned for Hinglish, and Gnani text-to-speech with consent-based voice cloning. The reasoning model is Gnani's 30B Evon, which I self-host on vLLM on an H100, with a small classifier that hints which tool to use.
+- **Memory.** It remembers songs, places, visits and preferences, so "wahi wala gaana" plays the song from yesterday's drive.
+- **Safety.** Crash detection with an SOS flow (an SMS with your location and nearby hospitals, a call, and a call-112 announcement). A Guardian mode quiets Sam's chatter at speed and suggests breaks.
+- **Built end to end:** a Kotlin Android app (phone, car stereo and Android Auto) and a FastAPI server that orchestrates the tools, with whole-conversation evals against the real model.
+
+### [The Agent Exchange](https://github.com/RajvanshMalhotra/razorpay): agentic commerce on Razorpay, built solo
+- **An AI agent for every merchant.** Each Razorpay merchant gets an agent that finds trading partners, negotiates prices, settles on real Razorpay payments and keeps the books.
+- **Explainable, bounded money movement.** Every payment passes a policy gate that records its ruling **before** any money moves, with per-payment and unknown-counterparty caps.
+- **Self-repairing books.** An accountant agent reconciles against Razorpay. When the books drift from Razorpay, it freezes only the affected merchant, repairs the record using Razorpay's own IDs, and resumes trading.
+- **Recorded run:** 32 merchant agents, 67 negotiations, and ₹1,39,884 committed on Razorpay test-mode orders. The gate ruled 49 payments allowed and 25 refused; 17 of 21 drifts were repaired with no human involved. 708 tests.
+
 ### [Gotham Orbital](https://github.com/RajvanshMalhotra/optimum_ReAct): agentic satellite intelligence platform
 - **Agents and memory.** A multi-agent platform I designed and built from scratch on my own ReAct framework. It runs **3 concurrent LLM agents** over a hybrid memory layer that combines BM25 search, embeddings and a knowledge graph.
 - **Production backend.** Deployed on **AWS EC2** with Docker and GitHub Actions CI/CD, with concurrency limits and automatic retries for resilience. The frontend is in [Gotham-frontend](https://github.com/RajvanshMalhotra/Gotham-frontend).
@@ -90,6 +103,7 @@ Training on GPUs wastes much of the hardware's potential: one slow or failing GP
 
 ## Achievements
 
+- **Winner, Gnani.ai hackathon**, with Sam, a Hinglish voice co-driver.
 - **Amazon ML Challenge 2026:** All-India Rank **313**, up from Rank 2313 in 2025.
 - **Top 50** in the Rumik Hackathon.
 - **IEEE Xplore publication** on physics-informed battery health estimation.
